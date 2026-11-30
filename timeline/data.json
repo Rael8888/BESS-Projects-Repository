@@ -1,5 +1,5 @@
 {
- "generated": "2026-10-28T20:05:36.900Z",
+ "generated": "2026-11-30T11:08:13.029Z",
  "projects": {
   "iezeris": {
    "name": "Project Iezeris",
@@ -15,7 +15,7 @@
      "name": "SPA drafting & negotiation",
      "s": "2026-12-01",
      "e": "2027-03-19",
-     "st": "not",
+     "st": "done",
      "ph": "pre",
      "own": "Legal counsel",
      "crit": 1,
