@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-03T16:46:11.977Z",
+ "generated": "2026-12-04T09:07:00.486Z",
  "projects": {
   "ezeris": {
    "name": "Project Ezeris",
@@ -108,7 +108,7 @@
      "gate": 1,
      "st": "ontrack",
      "ph": "impl",
-     "own": "Tudor & Entex",
+     "own": "Tudor, Entex",
      "dep": [],
      "note": "",
      "url": "https://app.notion.com/p/NIS2-Cyber-42af912a036f80079495d64b0e803462"
