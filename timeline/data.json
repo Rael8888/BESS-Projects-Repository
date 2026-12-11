@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-11T09:06:11.000Z",
+ "generated": "2026-12-11T16:36:15.000Z",
  "projects": {
   "ezeris": {
    "name": "Project Ezeris",
@@ -316,17 +316,50 @@
      "url": "https://app.notion.com/p/Finance-mix-407f912a036f816c8b71c50097a625e9"
     },
     {
-     "id": "42af912a036f8056b9e6ce7d62542274",
-     "lane": "build",
-     "name": "Engineering & execution details",
-     "s": "2027-01-14",
-     "e": "2027-05-31",
+     "id": "433f912a036f815c8009fdb83463cc1c",
+     "lane": "proc",
+     "name": "AC works PT+DDE procurement",
+     "s": "2026-12-11",
+     "e": "2027-01-31",
      "st": "ontrack",
      "ph": "impl",
-     "own": "EPC, Catalin",
+     "own": "Tudor, Catalin",
+     "crit": 1,
      "dep": [],
-     "note": "",
-     "url": "https://app.notion.com/p/Engineering-execution-details-42af912a036f8056b9e6ce7d62542274"
+     "note": "Special procurement procedure for the AC works part only of the technical project (PT + DDE): 20 kV upstream / grid side, which is already clear. Split out from the rest of the technical project, whose BESS-side details are not yet fixed.",
+     "url": "https://app.notion.com/p/AC-works-PT-DDE-procurement-433f912a036f815c8009fdb83463cc1c"
+    },
+    {
+     "id": "433f912a036f81788ff3fcfc97dd3619",
+     "lane": "grid",
+     "name": "AC works PT+DDE design",
+     "s": "2027-02-01",
+     "e": "2027-04-30",
+     "st": "not",
+     "ph": "impl",
+     "own": "AC designer (TBD), Catalin",
+     "crit": 1,
+     "dep": [
+      "433f912a036f815c8009fdb83463cc1c"
+     ],
+     "note": "Technical project and execution details for the AC part (20 kV upstream). Feeds the grid connection works.",
+     "url": "https://app.notion.com/p/AC-works-PT-DDE-design-433f912a036f81788ff3fcfc97dd3619"
+    },
+    {
+     "id": "42af912a036f8056b9e6ce7d62542274",
+     "lane": "build",
+     "name": "BESS PT+DDE (rest of technical project)",
+     "s": "2027-05-01",
+     "e": "2027-06-30",
+     "st": "not",
+     "ph": "impl",
+     "own": "EPC, Catalin",
+     "dep": [
+      "42af912a036f80dab1fbf604b80af166",
+      "407f912a036f81d291ffdeaf84c36a64"
+     ],
+     "note": "Technical project and execution details for everything except the AC works (BESS side). Starts after the building permit, once battery and technical details are fixed.",
+     "url": "https://app.notion.com/p/BESS-PT-DDE-rest-of-technical-project-42af912a036f8056b9e6ce7d62542274"
     },
     {
      "id": "42af912a036f809b86d6cac7663998af",
@@ -506,7 +539,8 @@
      "own": "EPC, Catalin",
      "crit": 1,
      "dep": [
-      "407f912a036f8129a88bed227e117213"
+      "407f912a036f8129a88bed227e117213",
+      "42af912a036f8056b9e6ce7d62542274"
      ],
      "note": "",
      "url": "https://app.notion.com/p/Civil-works-foundations-407f912a036f8126aa20f6c4dc8326cc"
@@ -524,7 +558,8 @@
      "dep": [
       "407f912a036f81b8837efee35c4494f3",
       "42af912a036f80dab1fbf604b80af166",
-      "407f912a036f8129a88bed227e117213"
+      "407f912a036f8129a88bed227e117213",
+      "433f912a036f81788ff3fcfc97dd3619"
      ],
      "note": "",
      "url": "https://app.notion.com/p/Grid-connection-works-407f912a036f81fd8767eac99eee5027"
