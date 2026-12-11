@@ -3,6 +3,7 @@
 Branded pre-SPA → COD timeline, embedded in Notion.
 
 - **Edit data:** Notion → RENEWD Project Timelines → Projects / Milestones databases.
+- **Sub-items:** set a row's **Parent item** in Milestones to nest it (one level). Sub-items stay in Notion only; the widget shows the parent's bar, lists the sub-items in its note, and redirects links that point at a sub-item to the parent. Keep the parent's dates spanning its sub-items.
 - **Widget link:** `https://rael8888.github.io/BESS-Projects-Repository/timeline/?project=<Code>`
 - **Sync:** `.github/workflows/timeline-sync.yml` runs every 30 min (or on demand from the Actions tab), reads Notion and rewrites `timeline/data.json`. Only projects with **Publish to widget** ticked are exported.
 

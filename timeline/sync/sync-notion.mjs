@@ -67,8 +67,26 @@ for (const p of projects) {
   };
 }
 
+// Sub-items: rows with a "Parent item" stay off the widget. Their parent keeps
+// the bar, links that point at a sub-item are redirected to its parent, and the
+// parent's note lists its sub-items with status and dates.
+const parentOf = {};
+const subsOf = {};
+const fmt = d => (d ? new Date(d + "T00:00:00Z").toLocaleDateString("en-GB", { day: "numeric", month: "short", year: "numeric", timeZone: "UTC" }) : "");
 for (const m of milestones) {
   const P = m.properties;
+  const par = rel(P["Parent item"])[0];
+  if (!par) continue;
+  parentOf[id(m.id)] = par;
+  const d = P["Dates"]?.date;
+  const when = d?.start ? (d.end ? `${fmt(d.start)} – ${fmt(d.end)}` : fmt(d.start)) : "no date";
+  (subsOf[par] ??= []).push(`${txt(P["Name"])} (${sel(P["Status"]) || "Not started"}, ${when})`);
+}
+const up = x => parentOf[x] ?? x;
+
+for (const m of milestones) {
+  const P = m.properties;
+  if (parentOf[id(m.id)]) continue;
   const date = P["Dates"]?.date;
   if (!date?.start) continue;
   const lane = LANE[sel(P["Workstream"])];
@@ -88,8 +106,8 @@ for (const m of milestones) {
       ph: sel(P["Phase"]) === "Pre-SPA" ? "pre" : "impl",
       own: txt(P["Owner"]),
       ...(chk(P["Critical path"]) ? { crit: 1 } : {}),
-      dep: rel(P["Depends on"]),
-      note: txt(P["Note"]),
+      dep: [...new Set(rel(P["Depends on"]).map(up))].filter(x => x !== id(m.id)),
+      note: [txt(P["Note"]), ...(subsOf[id(m.id)] ? ["Sub-items: " + subsOf[id(m.id)].join(" · ")] : [])].filter(Boolean).join("\n"),
       url: m.url,
     });
   }

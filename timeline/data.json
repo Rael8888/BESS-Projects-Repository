@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-11T16:36:15.000Z",
+ "generated": "2026-12-11T16:47:08.000Z",
  "projects": {
   "ezeris": {
    "name": "Project Ezeris",
@@ -330,36 +330,20 @@
      "url": "https://app.notion.com/p/AC-works-PT-DDE-procurement-433f912a036f815c8009fdb83463cc1c"
     },
     {
-     "id": "433f912a036f81788ff3fcfc97dd3619",
-     "lane": "grid",
-     "name": "AC works PT+DDE design",
+     "id": "433f912a036f8108ab6af5520cfebe0a",
+     "lane": "build",
+     "name": "PT + DDE",
      "s": "2027-02-01",
-     "e": "2027-04-30",
+     "e": "2027-06-30",
      "st": "not",
      "ph": "impl",
-     "own": "AC designer (TBD), Catalin",
+     "own": "Catalin, designers",
      "crit": 1,
      "dep": [
       "433f912a036f815c8009fdb83463cc1c"
      ],
-     "note": "Technical project and execution details for the AC part (20 kV upstream). Feeds the grid connection works.",
-     "url": "https://app.notion.com/p/AC-works-PT-DDE-design-433f912a036f81788ff3fcfc97dd3619"
-    },
-    {
-     "id": "42af912a036f8056b9e6ce7d62542274",
-     "lane": "build",
-     "name": "BESS PT+DDE (rest of technical project)",
-     "s": "2027-05-01",
-     "e": "2027-06-30",
-     "st": "not",
-     "ph": "impl",
-     "own": "EPC, Catalin",
-     "dep": [
-      "42af912a036f80dab1fbf604b80af166",
-      "407f912a036f81d291ffdeaf84c36a64"
-     ],
-     "note": "Technical project and execution details for everything except the AC works (BESS side). Starts after the building permit, once battery and technical details are fixed.",
-     "url": "https://app.notion.com/p/BESS-PT-DDE-rest-of-technical-project-42af912a036f8056b9e6ce7d62542274"
+     "note": "Technical project + execution details. Parent item: split into AC works design and BESS containers design (see Sub-items). Keep its dates spanning its sub-items.\nSub-items: AC works design (Not started, 1 Feb 2027 – 30 Apr 2027) · BESS containers design (Not started, 1 May 2027 – 30 Jun 2027)",
+     "url": "https://app.notion.com/p/PT-DDE-433f912a036f8108ab6af5520cfebe0a"
     },
     {
      "id": "42af912a036f809b86d6cac7663998af",
@@ -540,7 +524,7 @@
      "crit": 1,
      "dep": [
       "407f912a036f8129a88bed227e117213",
-      "42af912a036f8056b9e6ce7d62542274"
+      "433f912a036f8108ab6af5520cfebe0a"
      ],
      "note": "",
      "url": "https://app.notion.com/p/Civil-works-foundations-407f912a036f8126aa20f6c4dc8326cc"
@@ -559,7 +543,7 @@
       "407f912a036f81b8837efee35c4494f3",
       "42af912a036f80dab1fbf604b80af166",
       "407f912a036f8129a88bed227e117213",
-      "433f912a036f81788ff3fcfc97dd3619"
+      "433f912a036f8108ab6af5520cfebe0a"
      ],
      "note": "",
      "url": "https://app.notion.com/p/Grid-connection-works-407f912a036f81fd8767eac99eee5027"
