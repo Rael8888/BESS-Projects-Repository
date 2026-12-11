@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-11T16:47:08.000Z",
+ "generated": "2026-12-11T17:41:58.769Z",
  "projects": {
   "ezeris": {
    "name": "Project Ezeris",
@@ -10,181 +10,48 @@
    "sample": false,
    "items": [
     {
-     "id": "407f912a036f816ba4d1dabd7445202c",
-     "lane": "permit",
-     "name": "Urbanism certificate (CU)",
-     "s": "2024-06-30",
-     "e": "2024-11-12",
-     "st": "done",
-     "ph": "pre",
-     "own": "Seller",
-     "dep": [],
-     "note": "",
-     "url": "https://app.notion.com/p/Urbanism-certificate-CU-407f912a036f816ba4d1dabd7445202c"
-    },
-    {
-     "id": "407f912a036f810ca6e9d0b43de56d5e",
-     "lane": "grid",
-     "name": "ATR issued",
-     "s": "2025-03-03",
-     "gate": 1,
-     "st": "done",
-     "ph": "pre",
-     "own": "DSO, Catalin",
-     "dep": [],
-     "note": "",
-     "url": "https://app.notion.com/p/ATR-issued-407f912a036f810ca6e9d0b43de56d5e"
-    },
-    {
-     "id": "407f912a036f81e18ea4c1b23e7f9275",
-     "lane": "grid",
-     "name": "ATR guarantee posted",
-     "s": "2025-07-15",
-     "e": "2025-08-31",
-     "st": "done",
-     "ph": "pre",
-     "own": "Seller",
-     "dep": [
-      "407f912a036f810ca6e9d0b43de56d5e"
-     ],
-     "note": "",
-     "url": "https://app.notion.com/p/ATR-guarantee-posted-407f912a036f81e18ea4c1b23e7f9275"
-    },
-    {
-     "id": "407f912a036f812191e0f2edefc85c49",
-     "lane": "permit",
-     "name": "Environmental decision",
-     "s": "2025-08-17",
-     "e": "2025-10-12",
-     "st": "done",
-     "ph": "pre",
-     "own": "Seller",
+     "id": "433f912a036f8108ab6af5520cfebe0a",
+     "lane": "build",
+     "name": "PT + DDE",
+     "s": "2027-02-01",
+     "e": "2027-06-30",
+     "st": "not",
+     "ph": "impl",
+     "own": "Catalin, designers",
      "crit": 1,
      "dep": [
-      "407f912a036f816ba4d1dabd7445202c"
+      "433f912a036f815c8009fdb83463cc1c"
      ],
-     "note": "Environmental agency asked for an additional noise study. Public consultation slipped about 4 weeks.",
-     "url": "https://app.notion.com/p/Environmental-decision-407f912a036f812191e0f2edefc85c49"
+     "note": "Technical project + execution details. Parent item: split into AC works design and BESS containers design (see Sub-items). Keep its dates spanning its sub-items.\nSub-items: AC works design (Not started, 1 Feb 2027 – 30 Apr 2027) · BESS containers design (Not started, 1 May 2027 – 30 Jun 2027)",
+     "url": "https://app.notion.com/p/PT-DDE-433f912a036f8108ab6af5520cfebe0a"
     },
     {
-     "id": "407f912a036f81b8837efee35c4494f3",
-     "lane": "grid",
-     "name": "Connection contract",
-     "s": "2026-05-06",
-     "e": "2026-06-10",
-     "st": "done",
-     "ph": "pre",
-     "own": "Seller / DSO",
-     "dep": [
-      "407f912a036f81e18ea4c1b23e7f9275"
-     ],
-     "note": "",
-     "url": "https://app.notion.com/p/Connection-contract-407f912a036f81b8837efee35c4494f3"
-    },
-    {
-     "id": "407f912a036f81639db3f00567362fb8",
-     "lane": "dd",
-     "name": "Technical DD",
-     "s": "2026-07-12",
-     "e": "2026-08-12",
-     "st": "done",
-     "ph": "pre",
-     "own": "Technical adviser",
-     "dep": [
-      "407f912a036f816d8720c9eb9c6df5b4"
-     ],
-     "note": "",
-     "url": "https://app.notion.com/p/Technical-DD-407f912a036f81639db3f00567362fb8"
-    },
-    {
-     "id": "407f912a036f81d3b2b1cc5a6fb2c76c",
-     "lane": "dd",
-     "name": "Legal DD",
-     "s": "2026-07-12",
-     "e": "2026-11-01",
-     "st": "done",
-     "ph": "pre",
-     "own": "Legal counsel",
-     "dep": [
-      "407f912a036f816d8720c9eb9c6df5b4"
-     ],
-     "note": "",
-     "url": "https://app.notion.com/p/Legal-DD-407f912a036f81d3b2b1cc5a6fb2c76c"
-    },
-    {
-     "id": "407f912a036f81c39d59ce187c93283e",
-     "lane": "commercial",
-     "name": "NDA & teaser review",
-     "s": "2026-08-05",
-     "e": "2026-08-10",
-     "st": "done",
-     "ph": "pre",
-     "own": "RENEWD",
-     "dep": [],
-     "note": "",
-     "url": "https://app.notion.com/p/NDA-teaser-review-407f912a036f81c39d59ce187c93283e"
-    },
-    {
-     "id": "407f912a036f814198a0c4f8131aea85",
-     "lane": "commercial",
-     "name": "Exclusivity",
-     "s": "2026-09-15",
-     "e": "2026-12-15",
-     "st": "done",
-     "ph": "pre",
-     "own": "Seller",
-     "dep": [
-      "407f912a036f816d8720c9eb9c6df5b4"
-     ],
-     "note": "90-day exclusivity. Extension clause if DD findings are open at day 75.",
-     "url": "https://app.notion.com/p/Exclusivity-407f912a036f814198a0c4f8131aea85"
-    },
-    {
-     "id": "407f912a036f816d8720c9eb9c6df5b4",
-     "lane": "commercial",
-     "name": "LOI signed",
-     "s": "2026-09-15",
-     "gate": 1,
-     "st": "done",
-     "ph": "pre",
-     "own": "RENEWD / Seller",
-     "dep": [],
-     "note": "",
-     "url": "https://app.notion.com/p/LOI-signed-407f912a036f816d8720c9eb9c6df5b4"
-    },
-    {
-     "id": "407f912a036f811d992dc1596d0c2779",
-     "lane": "commercial",
-     "name": "SPA drafting & negotiation",
-     "s": "2026-09-18",
-     "e": "2026-11-19",
-     "st": "done",
-     "ph": "pre",
-     "own": "Legal counsel",
+     "id": "433f912a036f815c8009fdb83463cc1c",
+     "lane": "proc",
+     "name": "AC works PT+DDE procurement",
+     "s": "2026-12-11",
+     "e": "2027-01-31",
+     "st": "ontrack",
+     "ph": "impl",
+     "own": "Tudor, Catalin",
      "crit": 1,
-     "dep": [
-      "407f912a036f81d3b2b1cc5a6fb2c76c",
-      "407f912a036f81639db3f00567362fb8"
-     ],
-     "note": "",
-     "url": "https://app.notion.com/p/SPA-drafting-negotiation-407f912a036f811d992dc1596d0c2779"
+     "dep": [],
+     "note": "Special procurement procedure for the AC works part only of the technical project (PT + DDE): 20 kV upstream / grid side, which is already clear. Split out from the rest of the technical project, whose BESS-side details are not yet fixed.",
+     "url": "https://app.notion.com/p/AC-works-PT-DDE-procurement-433f912a036f815c8009fdb83463cc1c"
     },
     {
-     "id": "407f912a036f81208a5bc6f2c32e0e08",
-     "lane": "commercial",
-     "name": "SPA signing",
-     "s": "2026-11-19",
-     "gate": 1,
-     "major": 1,
-     "st": "done",
-     "ph": "pre",
-     "own": "RENEWD / Seller",
+     "id": "433f912a036f81989007f68b6c4d4b94",
+     "lane": "proc",
+     "name": "Transformer procurement route",
+     "s": "2027-01-15",
+     "e": "2027-02-28",
+     "st": "not",
+     "ph": "impl",
+     "own": "Tudor, Aivis, EPC",
      "crit": 1,
-     "dep": [
-      "407f912a036f811d992dc1596d0c2779"
-     ],
-     "note": "SPA signed 19 Nov 2026.",
-     "url": "https://app.notion.com/p/SPA-signing-407f912a036f81208a5bc6f2c32e0e08"
+     "dep": [],
+     "note": "Decide how the HV transformer is procured (inside the EPC scope or bought directly by the owner) so the order or slot reservation can be placed by March 2027.",
+     "url": "https://app.notion.com/p/Transformer-procurement-route-433f912a036f81989007f68b6c4d4b94"
     },
     {
      "id": "433f912a036f812293f5ffd361bf57cd",
@@ -227,19 +94,64 @@
      "url": "https://app.notion.com/p/NIS2-component-quote-433f912a036f8164b8a7d48297bc0791"
     },
     {
-     "id": "42af912a036f80079495d64b0e803462",
-     "lane": "permit",
-     "name": "NIS2 & Cyber",
-     "s": "2026-12-16",
-     "e": "2027-12-31",
+     "id": "42af912a036f80a79f89c7a1c059dbb2",
+     "lane": "finance",
+     "name": "Financial model",
+     "s": "2027-01-05",
+     "e": "2027-02-28",
      "st": "ontrack",
      "ph": "impl",
-     "own": "Tudor, Entex",
+     "own": "Tudor, Bernhards, Aivis",
      "dep": [
-      "433f912a036f8164b8a7d48297bc0791"
+      "433f912a036f812293f5ffd361bf57cd",
+      "433f912a036f8161af13dbbebe2ef095"
      ],
-     "note": "RENEWD service with Entex: NIS2 compliance and cyber set-up, running through to COD.",
-     "url": "https://app.notion.com/p/NIS2-Cyber-42af912a036f80079495d64b0e803462"
+     "note": "",
+     "url": "https://app.notion.com/p/Financial-model-42af912a036f80a79f89c7a1c059dbb2"
+    },
+    {
+     "id": "42af912a036f80c2a1d7da4fe932ddb2",
+     "lane": "build",
+     "name": "OE",
+     "s": "2027-01-29",
+     "e": "2028-01-31",
+     "st": "ontrack",
+     "ph": "impl",
+     "own": "Tudor",
+     "dep": [],
+     "note": "Owner's engineer (RENEWD service), running through to COD.",
+     "url": "https://app.notion.com/p/OE-42af912a036f80c2a1d7da4fe932ddb2"
+    },
+    {
+     "id": "42af912a036f80cebcbbebb2c9630266",
+     "lane": "build",
+     "name": "Logistics & imports",
+     "s": "2027-07-15",
+     "e": "2027-10-15",
+     "st": "not",
+     "ph": "impl",
+     "own": "Tudor, Aivis, EPC, Catalin",
+     "dep": [
+      "407f912a036f81d291ffdeaf84c36a64",
+      "407f912a036f8129a88bed227e117213"
+     ],
+     "note": "",
+     "url": "https://app.notion.com/p/Logistics-imports-42af912a036f80cebcbbebb2c9630266"
+    },
+    {
+     "id": "42af912a036f807ca93edc47fa597931",
+     "lane": "proc",
+     "name": "Procurement procedure",
+     "s": "2027-01-29",
+     "e": "2027-04-30",
+     "st": "not",
+     "ph": "impl",
+     "own": "EPC, Aivis, Tudor, Catalin",
+     "dep": [
+      "433f912a036f8161af13dbbebe2ef095"
+     ],
+     "note": "",
+     "url": "https://app.notion.com/p/Procurement-procedure-42af912a036f807ca93edc47fa597931"
     },
     {
      "id": "42af912a036f80dab1fbf604b80af166",
@@ -253,6 +165,34 @@
      "dep": [],
      "note": "",
      "url": "https://app.notion.com/p/Building-permit-grid-works-42af912a036f80dab1fbf604b80af166"
+    },
+    {
+     "id": "42af912a036f809b86d6cac7663998af",
+     "lane": "commercial",
+     "name": "Insurance package & risk mitigation",
+     "s": "2027-01-14",
+     "e": "2027-04-30",
+     "st": "ontrack",
+     "ph": "impl",
+     "own": "Tudor, insurance broker",
+     "dep": [],
+     "note": "",
+     "url": "https://app.notion.com/p/Insurance-package-risk-mitigation-42af912a036f809b86d6cac7663998af"
+    },
+    {
+     "id": "42af912a036f80079495d64b0e803462",
+     "lane": "permit",
+     "name": "NIS2 & Cyber",
+     "s": "2026-12-16",
+     "e": "2027-12-31",
+     "st": "ontrack",
+     "ph": "impl",
+     "own": "Tudor, Entex",
+     "dep": [
+      "433f912a036f8164b8a7d48297bc0791"
+     ],
+     "note": "RENEWD service with Entex: NIS2 compliance and cyber set-up, running through to COD.",
+     "url": "https://app.notion.com/p/NIS2-Cyber-42af912a036f80079495d64b0e803462"
     },
     {
      "id": "42af912a036f8001b91bdbbeb0c929b5",
@@ -285,97 +225,6 @@
      "url": "https://app.notion.com/p/Share-transfer-42af912a036f80959772f252f92505eb"
     },
     {
-     "id": "42af912a036f80a79f89c7a1c059dbb2",
-     "lane": "finance",
-     "name": "Financial model",
-     "s": "2027-01-05",
-     "e": "2027-02-28",
-     "st": "ontrack",
-     "ph": "impl",
-     "own": "Tudor, Bernhards, Aivis",
-     "dep": [
-      "433f912a036f812293f5ffd361bf57cd",
-      "433f912a036f8161af13dbbebe2ef095"
-     ],
-     "note": "",
-     "url": "https://app.notion.com/p/Financial-model-42af912a036f80a79f89c7a1c059dbb2"
-    },
-    {
-     "id": "407f912a036f816c8b71c50097a625e9",
-     "lane": "finance",
-     "name": "Finance mix",
-     "s": "2027-01-11",
-     "e": "2027-03-31",
-     "st": "ontrack",
-     "ph": "impl",
-     "own": "Tudor",
-     "dep": [
-      "42af912a036f80a79f89c7a1c059dbb2"
-     ],
-     "note": "Funds are available; financing strategy not yet decided (could be equity only). Options:\n1. Local bank financing\n2. Investment bank financing\n3. Securities / tokenized funding (Switzerland, Luxembourg)\n4. Group / corporate funding via quasi-listing on LSE (new instrument)\n5. Private debt\n6. Equity / in-kind JV with parties bringing in equipment\nCounterparty names to be added later. Leverage not yet discussed.",
-     "url": "https://app.notion.com/p/Finance-mix-407f912a036f816c8b71c50097a625e9"
-    },
-    {
-     "id": "433f912a036f815c8009fdb83463cc1c",
-     "lane": "proc",
-     "name": "AC works PT+DDE procurement",
-     "s": "2026-12-11",
-     "e": "2027-01-31",
-     "st": "ontrack",
-     "ph": "impl",
-     "own": "Tudor, Catalin",
-     "crit": 1,
-     "dep": [],
-     "note": "Special procurement procedure for the AC works part only of the technical project (PT + DDE): 20 kV upstream / grid side, which is already clear. Split out from the rest of the technical project, whose BESS-side details are not yet fixed.",
-     "url": "https://app.notion.com/p/AC-works-PT-DDE-procurement-433f912a036f815c8009fdb83463cc1c"
-    },
-    {
-     "id": "433f912a036f8108ab6af5520cfebe0a",
-     "lane": "build",
-     "name": "PT + DDE",
-     "s": "2027-02-01",
-     "e": "2027-06-30",
-     "st": "not",
-     "ph": "impl",
-     "own": "Catalin, designers",
-     "crit": 1,
-     "dep": [
-      "433f912a036f815c8009fdb83463cc1c"
-     ],
-     "note": "Technical project + execution details. Parent item: split into AC works design and BESS containers design (see Sub-items). Keep its dates spanning its sub-items.\nSub-items: AC works design (Not started, 1 Feb 2027 – 30 Apr 2027) · BESS containers design (Not started, 1 May 2027 – 30 Jun 2027)",
-     "url": "https://app.notion.com/p/PT-DDE-433f912a036f8108ab6af5520cfebe0a"
-    },
-    {
-     "id": "42af912a036f809b86d6cac7663998af",
-     "lane": "commercial",
-     "name": "Insurance package & risk mitigation",
-     "s": "2027-01-14",
-     "e": "2027-04-30",
-     "st": "ontrack",
-     "ph": "impl",
-     "own": "Tudor, insurance broker",
-     "dep": [],
-     "note": "",
-     "url": "https://app.notion.com/p/Insurance-package-risk-mitigation-42af912a036f809b86d6cac7663998af"
-    },
-    {
-     "id": "407f912a036f8184bbe0f9962fd40487",
-     "lane": "proc",
-     "name": "EPC selection",
-     "s": "2027-01-15",
-     "e": "2027-03-31",
-     "st": "ontrack",
-     "ph": "impl",
-     "own": "Aivis, Tudor",
-     "crit": 1,
-     "dep": [
-      "433f912a036f812293f5ffd361bf57cd",
-      "42af912a036f8001b91bdbbeb0c929b5"
-     ],
-     "note": "",
-     "url": "https://app.notion.com/p/EPC-selection-407f912a036f8184bbe0f9962fd40487"
-    },
-    {
      "id": "42af912a036f808f858bf0851f96d2e0",
      "lane": "build",
      "name": "Establishment Authorization",
@@ -389,93 +238,34 @@
      "url": "https://app.notion.com/p/Establishment-Authorization-42af912a036f808f858bf0851f96d2e0"
     },
     {
-     "id": "42af912a036f807ca93edc47fa597931",
-     "lane": "proc",
-     "name": "Procurement procedure",
-     "s": "2027-01-29",
-     "e": "2027-04-30",
-     "st": "not",
-     "ph": "impl",
-     "own": "EPC, Aivis, Tudor, Catalin",
-     "dep": [
-      "433f912a036f8161af13dbbebe2ef095"
-     ],
-     "note": "",
-     "url": "https://app.notion.com/p/Procurement-procedure-42af912a036f807ca93edc47fa597931"
-    },
-    {
-     "id": "42af912a036f80c2a1d7da4fe932ddb2",
+     "id": "407f912a036f8103badbdf9e210aecc8",
      "lane": "build",
-     "name": "OE",
-     "s": "2027-01-29",
-     "e": "2028-01-31",
-     "st": "ontrack",
-     "ph": "impl",
-     "own": "Tudor",
-     "dep": [],
-     "note": "Owner's engineer (RENEWD service), running through to COD.",
-     "url": "https://app.notion.com/p/OE-42af912a036f80c2a1d7da4fe932ddb2"
-    },
-    {
-     "id": "407f912a036f81d291ffdeaf84c36a64",
-     "lane": "proc",
-     "name": "Battery selection",
-     "s": "2027-02-01",
-     "e": "2027-04-30",
-     "st": "ontrack",
-     "ph": "impl",
-     "own": "Aivis",
-     "dep": [
-      "42af912a036f807ca93edc47fa597931"
-     ],
-     "note": "",
-     "url": "https://app.notion.com/p/Battery-selection-407f912a036f81d291ffdeaf84c36a64"
-    },
-    {
-     "id": "433f912a036f81989007f68b6c4d4b94",
-     "lane": "proc",
-     "name": "Transformer procurement route",
-     "s": "2027-01-15",
-     "e": "2027-02-28",
+     "name": "Commissioning & tests",
+     "s": "2027-12-01",
+     "e": "2028-01-15",
      "st": "not",
      "ph": "impl",
-     "own": "Tudor, Aivis, EPC",
-     "crit": 1,
-     "dep": [],
-     "note": "Decide how the HV transformer is procured (inside the EPC scope or bought directly by the owner) so the order or slot reservation can be placed by March 2027.",
-     "url": "https://app.notion.com/p/Transformer-procurement-route-433f912a036f81989007f68b6c4d4b94"
-    },
-    {
-     "id": "407f912a036f81d3b8dbcb374a832cd8",
-     "lane": "proc",
-     "name": "HV transformer manufacture",
-     "s": "2027-03-01",
-     "e": "2027-11-15",
-     "st": "not",
-     "ph": "impl",
-     "own": "EPC or owner (route TBD)",
+     "own": "EPC",
      "crit": 1,
      "dep": [
-      "433f912a036f81989007f68b6c4d4b94",
-      "407f912a036f8184bbe0f9962fd40487"
-     ],
-     "note": "Longest lead item (~8-9 months). Procurement route not yet decided (see Transformer procurement route). To hit the COD window, the order or a paid slot reservation must be placed around March 2027, before financial close.",
-     "url": "https://app.notion.com/p/HV-transformer-manufacture-407f912a036f81d3b8dbcb374a832cd8"
-    },
-    {
-     "id": "407f912a036f818786dee433a0e24a71",
-     "lane": "finance",
-     "name": "Financing documentation",
-     "s": "2027-04-01",
-     "e": "2027-05-31",
-     "st": "not",
-     "ph": "impl",
-     "own": "Lender, Tudor, Bernhards",
-     "dep": [
-      "407f912a036f816c8b71c50097a625e9"
+      "407f912a036f813b8855e288be5eb276",
+      "407f912a036f81d99dc4c2ab8c065d7f"
      ],
      "note": "",
-     "url": "https://app.notion.com/p/Financing-documentation-407f912a036f818786dee433a0e24a71"
+     "url": "https://app.notion.com/p/Commissioning-tests-407f912a036f8103badbdf9e210aecc8"
+    },
+    {
+     "id": "407f912a036f810ca6e9d0b43de56d5e",
+     "lane": "grid",
+     "name": "ATR issued",
+     "s": "2025-03-03",
+     "gate": 1,
+     "st": "done",
+     "ph": "pre",
+     "own": "DSO, Catalin",
+     "dep": [],
+     "note": "",
+     "url": "https://app.notion.com/p/ATR-issued-407f912a036f810ca6e9d0b43de56d5e"
     },
     {
      "id": "407f912a036f810cb3a1d7f51720632c",
@@ -493,6 +283,91 @@
      ],
      "note": "Funding committed. Funds are available; if the investors fund from own money this gate is simply the funding decision, otherwise it is loan signing and first drawdown.",
      "url": "https://app.notion.com/p/Financial-close-407f912a036f810cb3a1d7f51720632c"
+    },
+    {
+     "id": "407f912a036f8119b9defc99add9095b",
+     "lane": "build",
+     "name": "COD",
+     "s": "2028-01-31",
+     "gate": 1,
+     "major": 1,
+     "st": "not",
+     "ph": "impl",
+     "own": "EPC, Catalin, Aivis, Tudor",
+     "crit": 1,
+     "dep": [
+      "407f912a036f8103badbdf9e210aecc8",
+      "407f912a036f81a79a92e3ecfae9436f"
+     ],
+     "note": "Target COD window Dec 2027 to Feb 2028; planned date sits mid-window.",
+     "url": "https://app.notion.com/p/COD-407f912a036f8119b9defc99add9095b"
+    },
+    {
+     "id": "407f912a036f811d992dc1596d0c2779",
+     "lane": "commercial",
+     "name": "SPA drafting & negotiation",
+     "s": "2026-09-18",
+     "e": "2026-11-19",
+     "st": "done",
+     "ph": "pre",
+     "own": "Legal counsel",
+     "crit": 1,
+     "dep": [
+      "407f912a036f81d3b2b1cc5a6fb2c76c",
+      "407f912a036f81639db3f00567362fb8"
+     ],
+     "note": "",
+     "url": "https://app.notion.com/p/SPA-drafting-negotiation-407f912a036f811d992dc1596d0c2779"
+    },
+    {
+     "id": "407f912a036f81208a5bc6f2c32e0e08",
+     "lane": "commercial",
+     "name": "SPA signing",
+     "s": "2026-11-19",
+     "gate": 1,
+     "major": 1,
+     "st": "done",
+     "ph": "pre",
+     "own": "RENEWD / Seller",
+     "crit": 1,
+     "dep": [
+      "407f912a036f811d992dc1596d0c2779"
+     ],
+     "note": "SPA signed 19 Nov 2026.",
+     "url": "https://app.notion.com/p/SPA-signing-407f912a036f81208a5bc6f2c32e0e08"
+    },
+    {
+     "id": "407f912a036f812191e0f2edefc85c49",
+     "lane": "permit",
+     "name": "Environmental decision",
+     "s": "2025-08-17",
+     "e": "2025-10-12",
+     "st": "done",
+     "ph": "pre",
+     "own": "Seller",
+     "crit": 1,
+     "dep": [
+      "407f912a036f816ba4d1dabd7445202c"
+     ],
+     "note": "Environmental agency asked for an additional noise study. Public consultation slipped about 4 weeks.",
+     "url": "https://app.notion.com/p/Environmental-decision-407f912a036f812191e0f2edefc85c49"
+    },
+    {
+     "id": "407f912a036f8126aa20f6c4dc8326cc",
+     "lane": "build",
+     "name": "Civil works & foundations",
+     "s": "2027-07-01",
+     "e": "2027-09-15",
+     "st": "not",
+     "ph": "impl",
+     "own": "EPC, Catalin",
+     "crit": 1,
+     "dep": [
+      "407f912a036f8129a88bed227e117213",
+      "433f912a036f8108ab6af5520cfebe0a"
+     ],
+     "note": "",
+     "url": "https://app.notion.com/p/Civil-works-foundations-407f912a036f8126aa20f6c4dc8326cc"
     },
     {
      "id": "407f912a036f8129a88bed227e117213",
@@ -513,21 +388,246 @@
      "url": "https://app.notion.com/p/Notice-to-proceed-NTP-407f912a036f8129a88bed227e117213"
     },
     {
-     "id": "407f912a036f8126aa20f6c4dc8326cc",
+     "id": "407f912a036f813b8855e288be5eb276",
      "lane": "build",
-     "name": "Civil works & foundations",
-     "s": "2027-07-01",
-     "e": "2027-09-15",
+     "name": "Equipment installation",
+     "s": "2027-09-01",
+     "e": "2027-11-30",
      "st": "not",
      "ph": "impl",
-     "own": "EPC, Catalin",
+     "own": "EPC (likely Electro Install)",
      "crit": 1,
      "dep": [
-      "407f912a036f8129a88bed227e117213",
-      "433f912a036f8108ab6af5520cfebe0a"
+      "407f912a036f8126aa20f6c4dc8326cc",
+      "42af912a036f80cebcbbebb2c9630266",
+      "407f912a036f81d3b8dbcb374a832cd8"
      ],
      "note": "",
-     "url": "https://app.notion.com/p/Civil-works-foundations-407f912a036f8126aa20f6c4dc8326cc"
+     "url": "https://app.notion.com/p/Equipment-installation-407f912a036f813b8855e288be5eb276"
+    },
+    {
+     "id": "407f912a036f814198a0c4f8131aea85",
+     "lane": "commercial",
+     "name": "Exclusivity",
+     "s": "2026-09-15",
+     "e": "2026-12-15",
+     "st": "done",
+     "ph": "pre",
+     "own": "Seller",
+     "dep": [
+      "407f912a036f816d8720c9eb9c6df5b4"
+     ],
+     "note": "90-day exclusivity. Extension clause if DD findings are open at day 75.",
+     "url": "https://app.notion.com/p/Exclusivity-407f912a036f814198a0c4f8131aea85"
+    },
+    {
+     "id": "407f912a036f81639db3f00567362fb8",
+     "lane": "dd",
+     "name": "Technical DD",
+     "s": "2026-07-12",
+     "e": "2026-08-12",
+     "st": "done",
+     "ph": "pre",
+     "own": "Technical adviser",
+     "dep": [
+      "407f912a036f816d8720c9eb9c6df5b4"
+     ],
+     "note": "",
+     "url": "https://app.notion.com/p/Technical-DD-407f912a036f81639db3f00567362fb8"
+    },
+    {
+     "id": "407f912a036f816ba4d1dabd7445202c",
+     "lane": "permit",
+     "name": "Urbanism certificate (CU)",
+     "s": "2024-06-30",
+     "e": "2024-11-12",
+     "st": "done",
+     "ph": "pre",
+     "own": "Seller",
+     "dep": [],
+     "note": "",
+     "url": "https://app.notion.com/p/Urbanism-certificate-CU-407f912a036f816ba4d1dabd7445202c"
+    },
+    {
+     "id": "407f912a036f816c8b71c50097a625e9",
+     "lane": "finance",
+     "name": "Finance mix",
+     "s": "2027-01-11",
+     "e": "2027-03-31",
+     "st": "ontrack",
+     "ph": "impl",
+     "own": "Tudor",
+     "dep": [
+      "42af912a036f80a79f89c7a1c059dbb2"
+     ],
+     "note": "Funds are available; financing strategy not yet decided (could be equity only). Options:\n1. Local bank financing\n2. Investment bank financing\n3. Securities / tokenized funding (Switzerland, Luxembourg)\n4. Group / corporate funding via quasi-listing on LSE (new instrument)\n5. Private debt\n6. Equity / in-kind JV with parties bringing in equipment\nCounterparty names to be added later. Leverage not yet discussed.",
+     "url": "https://app.notion.com/p/Finance-mix-407f912a036f816c8b71c50097a625e9"
+    },
+    {
+     "id": "407f912a036f816d8720c9eb9c6df5b4",
+     "lane": "commercial",
+     "name": "LOI signed",
+     "s": "2026-09-15",
+     "gate": 1,
+     "st": "done",
+     "ph": "pre",
+     "own": "RENEWD / Seller",
+     "dep": [],
+     "note": "",
+     "url": "https://app.notion.com/p/LOI-signed-407f912a036f816d8720c9eb9c6df5b4"
+    },
+    {
+     "id": "407f912a036f8184bbe0f9962fd40487",
+     "lane": "proc",
+     "name": "EPC selection",
+     "s": "2027-01-15",
+     "e": "2027-03-31",
+     "st": "ontrack",
+     "ph": "impl",
+     "own": "Aivis, Tudor",
+     "crit": 1,
+     "dep": [
+      "433f912a036f812293f5ffd361bf57cd",
+      "42af912a036f8001b91bdbbeb0c929b5"
+     ],
+     "note": "",
+     "url": "https://app.notion.com/p/EPC-selection-407f912a036f8184bbe0f9962fd40487"
+    },
+    {
+     "id": "407f912a036f818786dee433a0e24a71",
+     "lane": "finance",
+     "name": "Financing documentation",
+     "s": "2027-04-01",
+     "e": "2027-05-31",
+     "st": "not",
+     "ph": "impl",
+     "own": "Lender, Tudor, Bernhards",
+     "dep": [
+      "407f912a036f816c8b71c50097a625e9"
+     ],
+     "note": "",
+     "url": "https://app.notion.com/p/Financing-documentation-407f912a036f818786dee433a0e24a71"
+    },
+    {
+     "id": "407f912a036f81a79a92e3ecfae9436f",
+     "lane": "build",
+     "name": "PIF & ANRE licence",
+     "s": "2028-01-05",
+     "e": "2028-01-31",
+     "st": "not",
+     "ph": "impl",
+     "own": "EPC",
+     "dep": [
+      "407f912a036f8103badbdf9e210aecc8"
+     ],
+     "note": "",
+     "url": "https://app.notion.com/p/PIF-ANRE-licence-407f912a036f81a79a92e3ecfae9436f"
+    },
+    {
+     "id": "407f912a036f81b8837efee35c4494f3",
+     "lane": "grid",
+     "name": "Connection contract",
+     "s": "2026-05-06",
+     "e": "2026-06-10",
+     "st": "done",
+     "ph": "pre",
+     "own": "Seller / DSO",
+     "dep": [
+      "407f912a036f81e18ea4c1b23e7f9275"
+     ],
+     "note": "",
+     "url": "https://app.notion.com/p/Connection-contract-407f912a036f81b8837efee35c4494f3"
+    },
+    {
+     "id": "407f912a036f81c39d59ce187c93283e",
+     "lane": "commercial",
+     "name": "NDA & teaser review",
+     "s": "2026-08-05",
+     "e": "2026-08-10",
+     "st": "done",
+     "ph": "pre",
+     "own": "RENEWD",
+     "dep": [],
+     "note": "",
+     "url": "https://app.notion.com/p/NDA-teaser-review-407f912a036f81c39d59ce187c93283e"
+    },
+    {
+     "id": "407f912a036f81d291ffdeaf84c36a64",
+     "lane": "proc",
+     "name": "Battery selection",
+     "s": "2027-02-01",
+     "e": "2027-04-30",
+     "st": "ontrack",
+     "ph": "impl",
+     "own": "Aivis",
+     "dep": [
+      "42af912a036f807ca93edc47fa597931"
+     ],
+     "note": "",
+     "url": "https://app.notion.com/p/Battery-selection-407f912a036f81d291ffdeaf84c36a64"
+    },
+    {
+     "id": "407f912a036f81d3b2b1cc5a6fb2c76c",
+     "lane": "dd",
+     "name": "Legal DD",
+     "s": "2026-07-12",
+     "e": "2026-11-01",
+     "st": "done",
+     "ph": "pre",
+     "own": "Legal counsel",
+     "dep": [
+      "407f912a036f816d8720c9eb9c6df5b4"
+     ],
+     "note": "",
+     "url": "https://app.notion.com/p/Legal-DD-407f912a036f81d3b2b1cc5a6fb2c76c"
+    },
+    {
+     "id": "407f912a036f81d3b8dbcb374a832cd8",
+     "lane": "proc",
+     "name": "HV transformer manufacture",
+     "s": "2027-03-01",
+     "e": "2027-11-15",
+     "st": "not",
+     "ph": "impl",
+     "own": "EPC or owner (route TBD)",
+     "crit": 1,
+     "dep": [
+      "433f912a036f81989007f68b6c4d4b94",
+      "407f912a036f8184bbe0f9962fd40487"
+     ],
+     "note": "Longest lead item (~8-9 months). Procurement route not yet decided (see Transformer procurement route). To hit the COD window, the order or a paid slot reservation must be placed around March 2027, before financial close.",
+     "url": "https://app.notion.com/p/HV-transformer-manufacture-407f912a036f81d3b8dbcb374a832cd8"
+    },
+    {
+     "id": "407f912a036f81d99dc4c2ab8c065d7f",
+     "lane": "grid",
+     "name": "Energisation",
+     "s": "2027-12-01",
+     "gate": 1,
+     "st": "not",
+     "ph": "impl",
+     "own": "EPC",
+     "crit": 1,
+     "dep": [
+      "407f912a036f81fd8767eac99eee5027"
+     ],
+     "note": "",
+     "url": "https://app.notion.com/p/Energisation-407f912a036f81d99dc4c2ab8c065d7f"
+    },
+    {
+     "id": "407f912a036f81e18ea4c1b23e7f9275",
+     "lane": "grid",
+     "name": "ATR guarantee posted",
+     "s": "2025-07-15",
+     "e": "2025-08-31",
+     "st": "done",
+     "ph": "pre",
+     "own": "Seller",
+     "dep": [
+      "407f912a036f810ca6e9d0b43de56d5e"
+     ],
+     "note": "",
+     "url": "https://app.notion.com/p/ATR-guarantee-posted-407f912a036f81e18ea4c1b23e7f9275"
     },
     {
      "id": "407f912a036f81fd8767eac99eee5027",
@@ -547,106 +647,6 @@
      ],
      "note": "",
      "url": "https://app.notion.com/p/Grid-connection-works-407f912a036f81fd8767eac99eee5027"
-    },
-    {
-     "id": "42af912a036f80cebcbbebb2c9630266",
-     "lane": "build",
-     "name": "Logistics & imports",
-     "s": "2027-07-15",
-     "e": "2027-10-15",
-     "st": "not",
-     "ph": "impl",
-     "own": "Tudor, Aivis, EPC, Catalin",
-     "dep": [
-      "407f912a036f81d291ffdeaf84c36a64",
-      "407f912a036f8129a88bed227e117213"
-     ],
-     "note": "",
-     "url": "https://app.notion.com/p/Logistics-imports-42af912a036f80cebcbbebb2c9630266"
-    },
-    {
-     "id": "407f912a036f813b8855e288be5eb276",
-     "lane": "build",
-     "name": "Equipment installation",
-     "s": "2027-09-01",
-     "e": "2027-11-30",
-     "st": "not",
-     "ph": "impl",
-     "own": "EPC (likely Electro Install)",
-     "crit": 1,
-     "dep": [
-      "407f912a036f8126aa20f6c4dc8326cc",
-      "42af912a036f80cebcbbebb2c9630266",
-      "407f912a036f81d3b8dbcb374a832cd8"
-     ],
-     "note": "",
-     "url": "https://app.notion.com/p/Equipment-installation-407f912a036f813b8855e288be5eb276"
-    },
-    {
-     "id": "407f912a036f8103badbdf9e210aecc8",
-     "lane": "build",
-     "name": "Commissioning & tests",
-     "s": "2027-12-01",
-     "e": "2028-01-15",
-     "st": "not",
-     "ph": "impl",
-     "own": "EPC",
-     "crit": 1,
-     "dep": [
-      "407f912a036f813b8855e288be5eb276",
-      "407f912a036f81d99dc4c2ab8c065d7f"
-     ],
-     "note": "",
-     "url": "https://app.notion.com/p/Commissioning-tests-407f912a036f8103badbdf9e210aecc8"
-    },
-    {
-     "id": "407f912a036f81d99dc4c2ab8c065d7f",
-     "lane": "grid",
-     "name": "Energisation",
-     "s": "2027-12-01",
-     "gate": 1,
-     "st": "not",
-     "ph": "impl",
-     "own": "EPC",
-     "crit": 1,
-     "dep": [
-      "407f912a036f81fd8767eac99eee5027"
-     ],
-     "note": "",
-     "url": "https://app.notion.com/p/Energisation-407f912a036f81d99dc4c2ab8c065d7f"
-    },
-    {
-     "id": "407f912a036f81a79a92e3ecfae9436f",
-     "lane": "build",
-     "name": "PIF & ANRE licence",
-     "s": "2028-01-05",
-     "e": "2028-01-31",
-     "st": "not",
-     "ph": "impl",
-     "own": "EPC",
-     "dep": [
-      "407f912a036f8103badbdf9e210aecc8"
-     ],
-     "note": "",
-     "url": "https://app.notion.com/p/PIF-ANRE-licence-407f912a036f81a79a92e3ecfae9436f"
-    },
-    {
-     "id": "407f912a036f8119b9defc99add9095b",
-     "lane": "build",
-     "name": "COD",
-     "s": "2028-01-31",
-     "gate": 1,
-     "major": 1,
-     "st": "not",
-     "ph": "impl",
-     "own": "EPC, Catalin, Aivis, Tudor",
-     "crit": 1,
-     "dep": [
-      "407f912a036f8103badbdf9e210aecc8",
-      "407f912a036f81a79a92e3ecfae9436f"
-     ],
-     "note": "Target COD window Dec 2027 to Feb 2028; planned date sits mid-window.",
-     "url": "https://app.notion.com/p/COD-407f912a036f8119b9defc99add9095b"
     }
    ]
   }
