@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-11T09:01:32.000Z",
+ "generated": "2026-12-11T09:06:11.000Z",
  "projects": {
   "ezeris": {
    "name": "Project Ezeris",
@@ -415,6 +415,20 @@
      "url": "https://app.notion.com/p/Battery-selection-407f912a036f81d291ffdeaf84c36a64"
     },
     {
+     "id": "433f912a036f81989007f68b6c4d4b94",
+     "lane": "proc",
+     "name": "Transformer procurement route",
+     "s": "2027-01-15",
+     "e": "2027-02-28",
+     "st": "not",
+     "ph": "impl",
+     "own": "Tudor, Aivis, EPC",
+     "crit": 1,
+     "dep": [],
+     "note": "Decide how the HV transformer is procured (inside the EPC scope or bought directly by the owner) so the order or slot reservation can be placed by March 2027.",
+     "url": "https://app.notion.com/p/Transformer-procurement-route-433f912a036f81989007f68b6c4d4b94"
+    },
+    {
      "id": "407f912a036f81d3b8dbcb374a832cd8",
      "lane": "proc",
      "name": "HV transformer manufacture",
@@ -422,12 +436,13 @@
      "e": "2027-11-15",
      "st": "not",
      "ph": "impl",
-     "own": "EPC",
+     "own": "EPC or owner (route TBD)",
      "crit": 1,
      "dep": [
+      "433f912a036f81989007f68b6c4d4b94",
       "407f912a036f8184bbe0f9962fd40487"
      ],
-     "note": "Longest lead item (~8-9 months). To hit the COD window the order or a paid slot reservation must be placed around EPC award (Mar 2027), before financial close.",
+     "note": "Longest lead item (~8-9 months). Procurement route not yet decided (see Transformer procurement route). To hit the COD window, the order or a paid slot reservation must be placed around March 2027, before financial close.",
      "url": "https://app.notion.com/p/HV-transformer-manufacture-407f912a036f81d3b8dbcb374a832cd8"
     },
     {
